@@ -1,0 +1,7 @@
+lang,size,model,protocol,chunks,authors,accuracy,macro_f1,books_correct
+uk,1000,delta,book,334,8,0.784,0.77,23/25
+uk,1000,delta,random,334,8,0.946,0.946,
+uk,1000,char,book,334,8,0.856,0.849,23/25
+uk,1000,char,random,334,8,1.0,1.0,
+uk,1000,pos,book,334,8,0.635,0.618,22/25
+uk,1000,pos,random,334,8,0.904,0.903,
